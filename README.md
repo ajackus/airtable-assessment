@@ -98,7 +98,7 @@ Complete all core tasks. Bonus tasks are optional and only add points: a strong 
 ## How to submit
 
 1. Name your base **Kestrel - Your Full Name**.
-2. Invite **[Ajackus reviewer email]** to the base with **Creator** permission. We need Creator access to see your automations, interfaces and scripts. A public share link alone is not accepted.
+2. Invite [assessment@ajackus.com](mailto:assessment@ajackus.com) to the base with **Creator** permission. We need Creator access to see your automations, interfaces and scripts. A public share link alone is not accepted.
 3. Reply to the assignment email with:
    - the link to your base
    - where your README is (README table or Google Doc link)
